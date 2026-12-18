@@ -1,0 +1,4 @@
+include LICENSE NOTICE README.md CITATION.cff *.md
+include bin/verify-sct
+recursive-include examples *.py
+recursive-include tests *.py
