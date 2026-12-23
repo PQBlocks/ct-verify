@@ -20,4 +20,4 @@
 
 ## Contact
 
-- Maintainer: Govind Dubey (`@MrGovindDubey`, `govinddubeycse+pqblocks@gmail.com`)
+- Maintainer: Govind Dubey (`@MrGovindDubey`, `contact@pqblocks.org`)

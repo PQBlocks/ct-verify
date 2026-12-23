@@ -10,7 +10,7 @@
 
 Please report security vulnerabilities responsibly via private email rather than opening a public GitHub issue:
 
-- **Security Contact**: Govind Dubey (`govinddubeycse+pqblocks@gmail.com`)
+- **Security Contact**: Govind Dubey (`security@pqblocks.org`)
 - **GitHub**: `@MrGovindDubey` (`https://github.com/PQBlocks/ct-verify`)
 
 Include:

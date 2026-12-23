@@ -143,6 +143,6 @@ Exit codes:
 
 ## Maintainer & License
 
-- **Author / Maintainer**: Govind Dubey (`@MrGovindDubey`, `govinddubeycse+pqblocks@gmail.com`)
+- **Author / Maintainer**: Govind Dubey (`@MrGovindDubey`, `contact@pqblocks.org`)
 - **Organization**: [PQBlocks](https://pqblocks.github.io)
 - **License**: [Apache-2.0](LICENSE) (see [NOTICE](NOTICE))
